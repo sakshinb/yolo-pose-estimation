@@ -1,8 +1,8 @@
-# Group Members
-Preeti Koli - PRN: 202301040213
-Sakshi Bhingarkar - PRN : 202301040260
-Vaishnavi Thorave - PRN: 202301040261
-Kulshree Nakshane - PRN: 202301040299
+# Group Member
+- Preeti Koli – PRN: 202301040213
+- Sakshi Bhingarkar – PRN: 202301040260
+- Vaishnavi Thorave – PRN: 202301040261
+- Kulshree Nakshane – PRN: 202301040299
 
 # 🧍 YOLOv8 Pose Estimation – Human Pose Detection System
 
